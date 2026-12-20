@@ -1,4 +1,13 @@
+---
+date: 2026-12-20
+description: "How StudyFloat on the Mac feeds the iPhone StudyFloat widget: the data.json format and how the Mac publishes it to the widget artifact"
+tags:
+  - reference
+---
+
 # StudyFloat → iPhone widget: the Mac half
+
+Part of [[Home|the vault]]'s tooling.
 
 The iPhone widget (artifact "StudyFloat", https://claude.ai/artifact/C2sDADFW32k3vATbE5E9nV, slug `59573639-9e79-46f4-8c48-127d833e7556`) now shows only what StudyFloat on the Mac sends it. It reads one file, `data.json`, from the artifact.
 
