@@ -1,0 +1,12 @@
+{"level": 3, "use": "personal",
+ "core": "hours studied today vs 6h goal, running timer with start/pause, which course is being studied, today's grade letter, this week's hours",
+ "asked": "",
+ "theme": false,
+ "build": "tea",
+ "things": ["hourglass", "book spines on a shelf", "desk lamp", "library card", "notebook page with ruled lines", "bookmark ribbon"],
+ "ideas": [
+  {"name": "Filling hourglass", "body": "a flat hourglass whose lower bulb fills with sand as hours grow, deep navy ground, sand amber", "holds": "sand level = share of 6h goal, number beside it is hours today", "detail": "no glass shine, no stand", "own": false, "ground": "#14213D #1F2E52 #F2B544 #E8ECF5, dark twin #0E1730", "type": "rounded", "rows": "course name left, minutes right, small spine color dot", "fit": 4, "calm": false},
+  {"name": "Shelf of spines", "body": "book spines standing on one shelf line, one spine per course, height = minutes today, each in its own course color on warm paper white", "holds": "spine height = minutes per course, big number = total today, grade letter as a bookmark tag", "detail": "no titles on spines, no wood grain", "own": false, "ground": "#FAF7F0 #2B2A33 #3A6FD8 #D8573C #2E9E6B, dark twin #17161C", "type": "default", "rows": "spine color, course name, time", "fit": 5, "calm": false},
+  {"name": "Lamp-lit desk", "body": "a warm round lamp glow circle on deep green, the glow ring is the progress ring", "holds": "ring = share of 6h, center = hours today, grade under it", "detail": "no lamp body, only the light", "own": false, "ground": "#0F3B2E #16513F #F4D58D #E9F2EE, dark twin #0A2A20", "type": "rounded", "rows": "course, time, play button", "fit": 4, "calm": false},
+  {"name": "Plain ruled card", "body": "white card, ink text, one blue accent for the progress bar and the play button", "holds": "big hours number, thin bar to 6h, grade letter right", "detail": "no object at all", "own": false, "ground": "#FFFFFF #1C1C1E #2F6FEB, dark twin #1C1C1E", "type": "default", "rows": "course name, time, start button", "fit": 4, "calm": true}
+ ]}
